@@ -9,6 +9,7 @@ export default defineConfig({
   integrations: [
     casoonPages({
       name: 'Skibidoo',
+      casoon: { path: '/e-commerce/', label: 'E-Commerce' },
       description:
         'Selbst gehostetes, headless betriebenes Shopsystem: Backend mit REST- und tRPC-API, Storefront, Admin und UI-Komponenten.',
       tagline: 'Headless-Shopsystem mit Hono und Astro',
